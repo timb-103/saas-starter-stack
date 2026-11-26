@@ -170,6 +170,7 @@ Learn even more from reading interviews from SaaS founders with at least $500 MR
 ### Authentification and User Management
 - [BoxyHQ](https://boxyhq.com) - Open source security building blocks for developers.
 - [Clerk](https://clerk.com) - The most comprehensive User Management Platform
+- [Scalekit SaaSKit](https://www.scalekit.com/auth-for-saas) - Auth for B2B SaaS: user management, enterprise SSO (SAML/OIDC), SCIM, and RBAC.
 
 ### CRM
 - [Wobaka](https://wobaka.com) - Refreshingly simple CRM and email automation
