@@ -140,6 +140,7 @@ Learn even more from reading interviews from SaaS founders with at least $500 MR
 - [DataDog](https://datadog.com) - See inside any stack, any app, at any scale, anywhere.
 - [OpenStatus](https://www.openstatus.dev/) - The open-source website & API monitoring platform.
 - [Sentry](https://sentry.io/) - Fully integrated, multi-environment performance monitoring & error tracking.
+- [TrustComponent Monitoring](https://www.trustcomponent.com/en/products/monitoring) - Hosted uptime monitoring with 10 free HTTP, ping or TCP checks and one status page.
 
 ### User Feedback
 - [Canny](https://canny.io) - Capture product feedback.
