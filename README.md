@@ -109,6 +109,7 @@ Learn even more from reading interviews from SaaS founders with at least $500 MR
 ### Social Media Management
 - [Pallyy](https://pallyy.com) - Scheduling platform for brands and agencies.
 - [Buffer](https://buffer.com)- Grow your audience on social and beyond.
+- [Sofia](https://www.sofia-post.com/en) - Draft and schedule social posts from photos shared on WhatsApp.
 - [StoryChief](https://storychief.io) - Content Marketing Platform for marketing teams.
 
 ### Blogging
